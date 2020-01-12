@@ -3,8 +3,9 @@ The Muscadine scoring system was developed using with Ubuntu running on the Wind
 ## Installation 
 ### From the Windows store install Ubuntu. 
 ### Install rbenv (Ruby version manager) 
-* sudu apt-get rbenv 
-###
+* see: https://github.com/rbenv/rbenv 
+### install ruby 2.6.3
+* rbenv install 2.6.3
 
 
 
